@@ -1,12 +1,6 @@
-<div align="center">
-
 # Focado
 
-**A small pixel avocado that keeps your focus block company.**
-
-</div>
-
-Focado is a macOS Pomodoro timer in a compact desktop window. Start a 25-minute focus session, take a break, and check the remaining time in the avocado's pit. The pixel art is drawn in Swift.
+A small Mac timer with a pixel avocado for company. Start a focus session, see the remaining time in the avocado pit, and take a break when the timer ends.
 
 ## Download
 
